@@ -41,14 +41,14 @@ The project uses a synthetically generated dataset containing 500 student record
 
 Dataset Variables:
 
-student_id = Unique student identifier.
-age = Student age.
-study_hours = Hours spent studying.
-attendance = Class attendance percentage.
-assignment_average = Average assignment score.
-sleep_hours = Hours spent sleeping.
-social_media_hours = Hours spent on social media.
-final_exam_score = Final examination score.
+- student_id = Unique student identifier.
+- age = Student age.
+- study_hours = Hours spent studying.
+- attendance = Class attendance percentage.
+- assignment_average = Average assignment score.
+- sleep_hours = Hours spent sleeping.
+- social_media_hours = Hours spent on social media.
+- final_exam_score = Final examination score.
 
 Dataset Source:
 
