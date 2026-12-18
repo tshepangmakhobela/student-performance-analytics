@@ -146,29 +146,47 @@ Setup:
 
 1. Clone the repository:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+   `
+   git clone https://github.com/tshepangmakhobela/student-performance-analytics.git
+   `
 
 2. Navigate into the project directory:
 
-cd student-performance-analytics
+   `
+   cd student-performance-analytics
+   `
 
 3. Create a virtual environment:
 
-python -m venv .venv
+   `
+   python -m venv .venv
+   `
 
 4. Activate the virtual environment on Windows PowerShell:
 
-.\.venv\Scripts\Activate.ps1
+   `
+   .\.venv\Scripts\Activate.ps1
+   `
 
 5. Install the project dependencies:
 
-pip install -r requirements.txt
+   `
+   pip install -r requirements.txt
+   `
 
-6. Run the Python scripts from the project root. For example:
+6. Run the Python scripts from the project root directory.
 
-python src/generate_data.py
+   Begin with the data-processing workflow:
 
-Follow the project's data-processing workflow before running the analysis and modelling scripts.
+   `
+   python src/generate_data.py
+   python src/introduce_data_issues.py
+   python src/inspect_data.py
+   python src/clean_data.py
+   python src/validate_data.py
+   `
+
+   Once data preparation is complete, run the exploratory analysis, statistical analysis, modelling, and visualisation scripts.
 
 Project Documentation:
 
