@@ -178,13 +178,13 @@ Setup:
 
    Begin with the data-processing workflow:
 
-   `
-   python src/generate_data.py
-   python src/introduce_data_issues.py
-   python src/inspect_data.py
-   python src/clean_data.py
-   python src/validate_data.py
-   `
+   
+   - `python src/generate_data.py`
+   - `python src/introduce_data_issues.py`
+   - `python src/inspect_data.py`
+   - `python src/clean_data.py`
+   - `python src/validate_data.py`
+   
 
    Once data preparation is complete, run the exploratory analysis, statistical analysis, modelling, and visualisation scripts.
 
